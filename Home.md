@@ -1,0 +1,2 @@
+
+I dont know if you'll get this but 100+ people look forward to more content to be added for the nds games, stumbling upon this github page has given me more hope for the community I hope you get back at us in the r/3dsqr community, I recommend this store to spread some love and im begging man please send more games over our way even if it needs to go under maintenance for an update 
